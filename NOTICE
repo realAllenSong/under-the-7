@@ -1,0 +1,22 @@
+under-the-7
+Copyright (C) 2026 Zhiyuan Song <https://github.com/realAllenSong>
+
+This program is free software: you can redistribute it and/or modify it under the terms of
+the GNU Affero General Public License, version 3, as published by the Free Software
+Foundation (see LICENSE). It comes with no warranty.
+
+Additional terms, under section 7(b) of the license:
+
+  Anyone who conveys this program or a work based on it, or lets users interact with it over
+  a network, must keep the attribution "Based on under-the-7 by Zhiyuan Song
+  (https://github.com/realAllenSong/under-the-7)" in the documentation or about page of
+  their work, and must not present the work as wholly their own.
+
+Commercial licences: to use under-the-7 without these terms (for example in a closed-source
+product or service), write to song@entropinia.com.
+
+Material by other people
+------------------------
+The licence above covers the code. The car and street models, the photos in assets/windows,
+the textures and the sound recordings belong to their authors and keep their own licences
+(CC BY or CC0). CREDITS.md lists each one.

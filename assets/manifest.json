@@ -1,0 +1,799 @@
+[
+ {
+  "path": "models/accord.glb",
+  "url": "https://huggingface.co/datasets/allenai/objaverse/resolve/main/glbs/000-125/54c227442c4b42dfbaa25e474ad9d736.glb",
+  "size": 11020340,
+  "sha256": "c89ce1b5fd9cd1a60cef820ff1d355726aeaf1996a1d43366e12aeb9a53035ec",
+  "source": "2018 Honda Accord",
+  "author": "roflowhale",
+  "licence": "CC BY 4.0",
+  "page": "https://sketchfab.com/3d-models/54c227442c4b42dfbaa25e474ad9d736"
+ },
+ {
+  "path": "models/bin.glb",
+  "url": "https://huggingface.co/datasets/allenai/objaverse/resolve/main/glbs/000-051/c5d23e21daef4fc2a62704149f5f9af6.glb",
+  "size": 3646896,
+  "sha256": "9d6dfb095d5dfe661ce58747ab53c1a518f102eeb8463d4e7c205faf7a3ea2c9",
+  "source": "Green City Trash Can",
+  "author": "Raphael Escamilla",
+  "licence": "CC BY 4.0",
+  "page": "https://sketchfab.com/3d-models/c5d23e21daef4fc2a62704149f5f9af6"
+ },
+ {
+  "path": "models/civic.glb",
+  "url": "https://huggingface.co/datasets/allenai/objaverse/resolve/main/glbs/000-093/ff844e296f214e709c0d0691d031c68b.glb",
+  "size": 18473368,
+  "sha256": "94ae66f4bad81b38ea8369af9b38990b5fde84b842696501e507c3cbd7f30519",
+  "source": "Honda civic",
+  "author": "Aldios",
+  "licence": "CC BY 4.0",
+  "page": "https://sketchfab.com/3d-models/ff844e296f214e709c0d0691d031c68b"
+ },
+ {
+  "path": "models/cones.glb",
+  "url": "https://huggingface.co/datasets/allenai/objaverse/resolve/main/glbs/000-050/e03b1d2dfdc0416bb8324d15573ea60c.glb",
+  "size": 5019420,
+  "sha256": "2e9013c1a890001eeaae146606b15dd298674514987555943e0663b241c95e83",
+  "source": "Traffic Cones",
+  "author": "NotAnotherApocalypticCo.",
+  "licence": "CC BY 4.0",
+  "page": "https://sketchfab.com/3d-models/e03b1d2dfdc0416bb8324d15573ea60c"
+ },
+ {
+  "path": "models/dryer.glb",
+  "url": "https://huggingface.co/datasets/allenai/objaverse/resolve/main/glbs/000-032/4949ac257c7848c7a6c9149218ecfaae.glb",
+  "size": 1883296,
+  "sha256": "dbe3a2d4ca274ef49e868a2e207aadf47e3c31bb3150f54295109c47e73a1b0f",
+  "source": "Washing Machine",
+  "author": "sixpence",
+  "licence": "CC BY 4.0",
+  "page": "https://sketchfab.com/3d-models/4949ac257c7848c7a6c9149218ecfaae"
+ },
+ {
+  "path": "models/hydrants.glb",
+  "url": "https://huggingface.co/datasets/allenai/objaverse/resolve/main/glbs/000-112/d021f42ea8c44afe9c90655beaa36d89.glb",
+  "size": 6619688,
+  "sha256": "52bad80554fbee6b7d01451b9079d6d4cffc7978d74278695cfdfdf2edbbf011",
+  "source": "American fire hydrant",
+  "author": "Fayruso",
+  "licence": "CC BY 4.0",
+  "page": "https://sketchfab.com/3d-models/d021f42ea8c44afe9c90655beaa36d89"
+ },
+ {
+  "path": "models/impala.glb",
+  "url": "https://huggingface.co/datasets/allenai/objaverse/resolve/main/glbs/000-080/35a1d4c543174abab8ae05a49612bdd3.glb",
+  "size": 11234188,
+  "sha256": "7f53675f8b845226a7abd2e22a4adee87344f50719146a218398f6dc4a204c88",
+  "source": "Chevrolet Impala 2009 Sedan (Old)",
+  "author": "Mac CGI",
+  "licence": "CC BY 4.0",
+  "page": "https://sketchfab.com/3d-models/35a1d4c543174abab8ae05a49612bdd3"
+ },
+ {
+  "path": "models/lexus.glb",
+  "url": "https://huggingface.co/datasets/allenai/objaverse/resolve/main/glbs/000-140/ec3a23f5653d44a68b4b2d5d6c3a582b.glb",
+  "size": 25083624,
+  "sha256": "b908984f9ae2c513bc88cff7b6265b490bffe43453cebb324cbb421ee3bf05c3",
+  "source": "2021 Lexus ES350 F Sport",
+  "author": "David_Holiday",
+  "licence": "CC BY 4.0",
+  "page": "https://sketchfab.com/3d-models/ec3a23f5653d44a68b4b2d5d6c3a582b"
+ },
+ {
+  "path": "models/q7.glb",
+  "url": "https://huggingface.co/datasets/allenai/objaverse/resolve/main/glbs/000-099/65917c52e0b24f1289126128600ed7aa.glb",
+  "size": 1315740,
+  "sha256": "8f40bd0d2fc6028c8e20dc7ad23cb39084ecf97ac2d730262b95cd9518e87ec9",
+  "source": "2015 Audi Q7",
+  "author": "razor24",
+  "licence": "CC BY 4.0",
+  "page": "https://sketchfab.com/3d-models/65917c52e0b24f1289126128600ed7aa"
+ },
+ {
+  "path": "models/saab.glb",
+  "url": "https://huggingface.co/datasets/allenai/objaverse/resolve/main/glbs/000-127/4db0bcbc183a452eb3ef692cce2fe36f.glb",
+  "size": 16568032,
+  "sha256": "9c6fbbd280d28f317da491b4a95741cc90f70a4c5c97ceb26f3301054dda56ea",
+  "source": "SAAB 9-5 blue sedan of 1997-2001",
+  "author": "blendffnike",
+  "licence": "CC BY 4.0",
+  "page": "https://sketchfab.com/3d-models/4db0bcbc183a452eb3ef692cce2fe36f"
+ },
+ {
+  "path": "models/sentra.glb",
+  "url": "https://huggingface.co/datasets/allenai/objaverse/resolve/main/glbs/000-071/4e261bd2d93a438ebdabf8cc6b41cf58.glb",
+  "size": 9693096,
+  "sha256": "f3e1d337e1e23001281b858d3539a0750531028106a5c8485d7001965d52de84",
+  "source": "Nissan Sentra B17",
+  "author": "Davidson",
+  "licence": "CC BY 4.0",
+  "page": "https://sketchfab.com/3d-models/4e261bd2d93a438ebdabf8cc6b41cf58"
+ },
+ {
+  "path": "models/sprinter.glb",
+  "url": "https://huggingface.co/datasets/allenai/objaverse/resolve/main/glbs/000-001/f69de1315bb049c8946d57f6006acd73.glb",
+  "size": 6639928,
+  "sha256": "47507f1fd4922343ee70143959d0627ac9ac0c8b79e4d1330c641fe5e8be9330",
+  "source": "Mercedes Benz Sprinter 2006",
+  "author": "Max",
+  "licence": "CC BY 4.0",
+  "page": "https://sketchfab.com/3d-models/f69de1315bb049c8946d57f6006acd73"
+ },
+ {
+  "path": "models/suburban.glb",
+  "url": "https://huggingface.co/datasets/allenai/objaverse/resolve/main/glbs/000-018/f541e4f42e9144b2adfcc6cb2eb645dd.glb",
+  "size": 6619836,
+  "sha256": "097906a7a3bb06f2dd1239210d4b3a95892ef58f43e38ce1e5a9260c183df78e",
+  "source": "Chevy Suburban 2015(Secret Service)",
+  "author": "David_Holiday",
+  "licence": "CC BY 4.0",
+  "page": "https://sketchfab.com/3d-models/f541e4f42e9144b2adfcc6cb2eb645dd"
+ },
+ {
+  "path": "models/taxi.glb",
+  "url": "https://huggingface.co/datasets/allenai/objaverse/resolve/main/glbs/000-006/2429a825ff1646568e8e6e1453f9c501.glb",
+  "size": 12490820,
+  "sha256": "c67595439490ab12e63de88b684a943a65eaf57ff57d77d9b248dca062a6d6bb",
+  "source": "2001 Crown Victoria Taxi Game Prop",
+  "author": "8sianDude",
+  "licence": "CC BY 4.0",
+  "page": "https://sketchfab.com/3d-models/2429a825ff1646568e8e6e1453f9c501"
+ },
+ {
+  "path": "models/tucson.glb",
+  "url": "https://huggingface.co/datasets/allenai/objaverse/resolve/main/glbs/000-037/7674a3bd168a451daf73fc0a33d39589.glb",
+  "size": 1152688,
+  "sha256": "4011dfd49efe2735387b66d131975488b936a4f241c1bbfb621a685ec8fa16f7",
+  "source": "2015 Hyundai Tucson",
+  "author": "razor24",
+  "licence": "CC BY 4.0",
+  "page": "https://sketchfab.com/3d-models/7674a3bd168a451daf73fc0a33d39589"
+ },
+ {
+  "path": "models/x5.glb",
+  "url": "https://huggingface.co/datasets/allenai/objaverse/resolve/main/glbs/000-100/9b211d525797457e988c903f67d0b753.glb",
+  "size": 19014304,
+  "sha256": "03f61906bc193523a76c58ad2fee031a94337069d7ae21018fd69d651f3fcd2a",
+  "source": "2020 BMW X5 M Competition",
+  "author": "David_Holiday",
+  "licence": "CC BY 4.0",
+  "page": "https://sketchfab.com/3d-models/9b211d525797457e988c903f67d0b753"
+ },
+ {
+  "path": "textures/asphalt_02/AO.jpg",
+  "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/4k/asphalt_02/asphalt_02_ao_4k.jpg",
+  "size": 8737135,
+  "sha256": "aed3afe9e5fb7c7689cb262fd13a7d6e19352cd903b6bdd3699ca04fea6cccae",
+  "source": "asphalt_02"
+ },
+ {
+  "path": "textures/asphalt_02/Diffuse.jpg",
+  "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/4k/asphalt_02/asphalt_02_diff_4k.jpg",
+  "size": 11654128,
+  "sha256": "d1601354507b6c4a46aa741b9134f9f23f738596a2bdcd20792e50ca554018e0",
+  "source": "asphalt_02"
+ },
+ {
+  "path": "textures/asphalt_02/Displacement.jpg",
+  "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/4k/asphalt_02/asphalt_02_disp_4k.jpg",
+  "size": 3285864,
+  "sha256": "c280f88b9c56bd6e96ba7c4070d0719bc656e9fba0ecc6618e6924853d0c85b9",
+  "source": "asphalt_02"
+ },
+ {
+  "path": "textures/asphalt_02/Rough.jpg",
+  "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/4k/asphalt_02/asphalt_02_rough_4k.jpg",
+  "size": 8506335,
+  "sha256": "62e0461c25fe1cb411abf8ef3afaf080e16bf96ef7fd2acd180e9867ce95aabd",
+  "source": "asphalt_02"
+ },
+ {
+  "path": "textures/asphalt_02/nor_gl.jpg",
+  "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/4k/asphalt_02/asphalt_02_nor_gl_4k.jpg",
+  "size": 17407651,
+  "sha256": "7b62b8f4eb9b365e403a06152e4fadaabf51b584b0a3bf9dbae28632edee5791",
+  "source": "asphalt_02"
+ },
+ {
+  "path": "textures/cardboard_box_01/cardboard_box_01.bin",
+  "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/4k/cardboard_box_01/cardboard_box_01.bin",
+  "size": 381936,
+  "sha256": "7212d43b4cb56459e46d31ab34dc7c310fcfbe170f4a588416dea07ae5628a4b",
+  "source": "cardboard_box_01"
+ },
+ {
+  "path": "textures/cardboard_box_01/cardboard_box_01.gltf",
+  "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/2k/cardboard_box_01/cardboard_box_01_2k.gltf",
+  "size": 2903,
+  "sha256": "feb1b53fa2edaae3708dc7d4f9f014d13a63e811b8bba334c36d86e75f61a002",
+  "source": "cardboard_box_01"
+ },
+ {
+  "path": "textures/cardboard_box_01/textures/cardboard_box_01_arm_2k.jpg",
+  "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/cardboard_box_01/cardboard_box_01_arm_2k.jpg",
+  "size": 1309578,
+  "sha256": "fefb333764dbf17a6679ecd0e04fbe45ae5eb312813796bdb373cb12eb1ffcdd",
+  "source": "cardboard_box_01"
+ },
+ {
+  "path": "textures/cardboard_box_01/textures/cardboard_box_01_diff_2k.jpg",
+  "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/cardboard_box_01/cardboard_box_01_diff_2k.jpg",
+  "size": 1987615,
+  "sha256": "5cdf1f747ba3f2fe656ed3258c2b74086f5ad727cbce58a821f34d0940c08053",
+  "source": "cardboard_box_01"
+ },
+ {
+  "path": "textures/cardboard_box_01/textures/cardboard_box_01_nor_gl_2k.jpg",
+  "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/cardboard_box_01/cardboard_box_01_nor_gl_2k.jpg",
+  "size": 3005768,
+  "sha256": "b3d77c012e93be72547b9476ef83341b8f617e2c9b5ea9c82c9e8ea1132ea8a2",
+  "source": "cardboard_box_01"
+ },
+ {
+  "path": "textures/concrete_pavement/AO.jpg",
+  "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/4k/concrete_pavement/concrete_pavement_ao_4k.jpg",
+  "size": 13028214,
+  "sha256": "c335500df3d0778abce52751c887b9906b4a75d434673352fe324ae64365aeb2",
+  "source": "concrete_pavement"
+ },
+ {
+  "path": "textures/concrete_pavement/Diffuse.jpg",
+  "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/4k/concrete_pavement/concrete_pavement_diff_4k.jpg",
+  "size": 14704410,
+  "sha256": "a1e3883c740fb73e24c8d4d181b8223382da967a4ffca01488a895d17676fb6b",
+  "source": "concrete_pavement"
+ },
+ {
+  "path": "textures/concrete_pavement/Displacement.jpg",
+  "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/4k/concrete_pavement/concrete_pavement_disp_4k.jpg",
+  "size": 7233170,
+  "sha256": "dc3eeb02a21a4802fe0de0bc683f2707145290b795a8fc6c80caa208e9165f2c",
+  "source": "concrete_pavement"
+ },
+ {
+  "path": "textures/concrete_pavement/Rough.jpg",
+  "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/4k/concrete_pavement/concrete_pavement_rough_4k.jpg",
+  "size": 8489706,
+  "sha256": "8da7c47876de509add8ac96270b71ae7ec070faf9dc36c9f0c0a75f70dac0619",
+  "source": "concrete_pavement"
+ },
+ {
+  "path": "textures/concrete_pavement/nor_gl.jpg",
+  "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/4k/concrete_pavement/concrete_pavement_nor_gl_4k.jpg",
+  "size": 19450705,
+  "sha256": "b4f5995016554bfefdb8b3eef8b4769a77136c55a5c392e13d54c6dabcc406a9",
+  "source": "concrete_pavement"
+ },
+ {
+  "path": "textures/covered_car/covered_car.bin",
+  "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/covered_car/covered_car.bin",
+  "size": 394464,
+  "sha256": "dcbd7bf82d415e30d02c3e7056013b44729de7b712868b5ab9bf29f2b3b8bc57",
+  "source": "covered_car"
+ },
+ {
+  "path": "textures/covered_car/covered_car.gltf",
+  "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/2k/covered_car/covered_car_2k.gltf",
+  "size": 9687,
+  "sha256": "7d53067dc7b60c94e05eebc43c6b956f56d35a57ef3568e7619bb92227ab8a1f",
+  "source": "covered_car"
+ },
+ {
+  "path": "textures/covered_car/textures/covered_car_arm_2k.jpg",
+  "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/covered_car/covered_car_arm_2k.jpg",
+  "size": 2661301,
+  "sha256": "09bb2ccf251ddd679dd147673443cd68ccc39db3f42ba037ad4185da1b8f6e1b",
+  "source": "covered_car"
+ },
+ {
+  "path": "textures/covered_car/textures/covered_car_diff_2k.jpg",
+  "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/covered_car/covered_car_diff_2k.jpg",
+  "size": 2034745,
+  "sha256": "d482fc7fe8ea8c523e9f29f581a4dd50e14bb060e09779c9633fc55a6473dffb",
+  "source": "covered_car"
+ },
+ {
+  "path": "textures/covered_car/textures/covered_car_nor_gl_2k.jpg",
+  "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/covered_car/covered_car_nor_gl_2k.jpg",
+  "size": 2956251,
+  "sha256": "c37a276f7f55e8477e066f0b0bf83a6cf770ab82cdcf3439bad1b939ff762ceb",
+  "source": "covered_car"
+ },
+ {
+  "path": "textures/metal_trash_can/metal_trash_can.bin",
+  "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/metal_trash_can/metal_trash_can.bin",
+  "size": 378288,
+  "sha256": "a9b9f526b655bef865933335f2cfc8c8f0bd1a35fda05b290a93e3061f2b6c8a",
+  "source": "metal_trash_can"
+ },
+ {
+  "path": "textures/metal_trash_can/metal_trash_can.gltf",
+  "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/2k/metal_trash_can/metal_trash_can_2k.gltf",
+  "size": 15481,
+  "sha256": "6d1ebfbbd1fc4bfa59f5c9ab9138981200e67d9dcf30a405045f6e415153b633",
+  "source": "metal_trash_can"
+ },
+ {
+  "path": "textures/metal_trash_can/textures/metal_trash_can_arm_2k.jpg",
+  "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/metal_trash_can/metal_trash_can_arm_2k.jpg",
+  "size": 2756651,
+  "sha256": "168c3143575152a64c4d5b205a53e0748d76eeb6ea8376e14914b41c9f6fd6a2",
+  "source": "metal_trash_can"
+ },
+ {
+  "path": "textures/metal_trash_can/textures/metal_trash_can_diff_2k.jpg",
+  "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/metal_trash_can/metal_trash_can_diff_2k.jpg",
+  "size": 2073937,
+  "sha256": "2f2cec31a3d8cd2117eb0358e253e53f78181310975441b9e6e45b580d0079e7",
+  "source": "metal_trash_can"
+ },
+ {
+  "path": "textures/metal_trash_can/textures/metal_trash_can_nor_gl_2k.jpg",
+  "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/metal_trash_can/metal_trash_can_nor_gl_2k.jpg",
+  "size": 3034809,
+  "sha256": "7bb12839b501bdb605be02a8ba86c3f283197ec35bbcb5be5a85e8cdfdb7f953",
+  "source": "metal_trash_can"
+ },
+ {
+  "path": "textures/metal_trash_can/textures/metal_trash_can_rust_arm_2k.jpg",
+  "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/metal_trash_can/metal_trash_can_rust_arm_2k.jpg",
+  "size": 2270609,
+  "sha256": "410d2508ed6ef2525f2126979f5a55f0f3d273bcb4ab5231f1a624c47f300488",
+  "source": "metal_trash_can"
+ },
+ {
+  "path": "textures/metal_trash_can/textures/metal_trash_can_rust_diff_2k.jpg",
+  "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/metal_trash_can/metal_trash_can_rust_diff_2k.jpg",
+  "size": 2716140,
+  "sha256": "b927a4eeb7be65eb8f0bb1fd8d4ae19647bf7a86759c09c0de43cdc8256a45d6",
+  "source": "metal_trash_can"
+ },
+ {
+  "path": "textures/metal_trash_can/textures/metal_trash_can_rust_nor_gl_2k.jpg",
+  "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/metal_trash_can/metal_trash_can_rust_nor_gl_2k.jpg",
+  "size": 4229931,
+  "sha256": "48c901b6acd1fa161fc9d0de0f4b6945629315133819f2d5ad5957a67686722c",
+  "source": "metal_trash_can"
+ },
+ {
+  "path": "textures/modular_fire_escape/modular_fire_escape.bin",
+  "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/modular_fire_escape/modular_fire_escape.bin",
+  "size": 515356,
+  "sha256": "5173033f47b33cbfe47fb38fb18ad99e6d78070ab7e1faf6fcc5a002afe98728",
+  "source": "modular_fire_escape"
+ },
+ {
+  "path": "textures/modular_fire_escape/modular_fire_escape.gltf",
+  "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/2k/modular_fire_escape/modular_fire_escape_2k.gltf",
+  "size": 13672,
+  "sha256": "f928224d622e2e518ae917ab92fcef341693a2c32a839f6c814b1f8dff531133",
+  "source": "modular_fire_escape"
+ },
+ {
+  "path": "textures/modular_fire_escape/textures/modular_fire_escape_01_arm_2k.jpg",
+  "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/modular_fire_escape/modular_fire_escape_01_arm_2k.jpg",
+  "size": 2727166,
+  "sha256": "afabe05d73d27cb7079f9acf8bf05ba21460dd92ecea7b6eca4d2b395644b8e6",
+  "source": "modular_fire_escape"
+ },
+ {
+  "path": "textures/modular_fire_escape/textures/modular_fire_escape_01_diff_2k.jpg",
+  "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/modular_fire_escape/modular_fire_escape_01_diff_2k.jpg",
+  "size": 2123381,
+  "sha256": "6890195b554f7d3bc9caa098be30673b7c21d08af8ce49f8379d93e56dd3438a",
+  "source": "modular_fire_escape"
+ },
+ {
+  "path": "textures/modular_fire_escape/textures/modular_fire_escape_01_nor_gl_2k.jpg",
+  "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/modular_fire_escape/modular_fire_escape_01_nor_gl_2k.jpg",
+  "size": 2451897,
+  "sha256": "967001955d1a3049ac90e26c87920199c281e709749961bb83838fa0e7cf4614",
+  "source": "modular_fire_escape"
+ },
+ {
+  "path": "textures/modular_fire_escape/textures/modular_fire_escape_02_arm_2k.jpg",
+  "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/modular_fire_escape/modular_fire_escape_02_arm_2k.jpg",
+  "size": 2874079,
+  "sha256": "ec1916947900e19706fa06935b9f4ce8f837cf392e01e758b28a60ba1c586770",
+  "source": "modular_fire_escape"
+ },
+ {
+  "path": "textures/modular_fire_escape/textures/modular_fire_escape_02_diff_2k.jpg",
+  "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/modular_fire_escape/modular_fire_escape_02_diff_2k.jpg",
+  "size": 2271643,
+  "sha256": "f2dfa6154feec86d2eb9e72a16695614ffa337487af65007915f71e45d703e86",
+  "source": "modular_fire_escape"
+ },
+ {
+  "path": "textures/modular_fire_escape/textures/modular_fire_escape_02_nor_gl_2k.jpg",
+  "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/modular_fire_escape/modular_fire_escape_02_nor_gl_2k.jpg",
+  "size": 3800107,
+  "sha256": "8277e70a2695b237c168a332831a1fe0daadb4f9ba300988873e4eb421c9ae04",
+  "source": "modular_fire_escape"
+ },
+ {
+  "path": "textures/modular_urban_apartments_facade/modular_urban_apartments_facade.bin",
+  "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/modular_urban_apartments_facade/modular_urban_apartments_facade.bin",
+  "size": 8168772,
+  "sha256": "f041e71b6bd31864f20dd64d3a82519454a603c300686161e0349ff44f838bf2",
+  "source": "modular_urban_apartments_facade"
+ },
+ {
+  "path": "textures/modular_urban_apartments_facade/modular_urban_apartments_facade.gltf",
+  "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/2k/modular_urban_apartments_facade/modular_urban_apartments_facade_2k.gltf",
+  "size": 270799,
+  "sha256": "ce1ef4af29b37ca558ca05c29f0b1cc65d5a51dd66627f9d979b5ffc948b5333",
+  "source": "modular_urban_apartments_facade"
+ },
+ {
+  "path": "textures/modular_urban_apartments_facade/textures/modular_urban_apartments_facade_objects_arm_2k.jpg",
+  "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/modular_urban_apartments_facade/modular_urban_apartments_facade_objects_arm_2k.jpg",
+  "size": 2748860,
+  "sha256": "8573bb7a15e809f635aa71fb0348355f93195394f1788bf05ea68ca4daa2e887",
+  "source": "modular_urban_apartments_facade"
+ },
+ {
+  "path": "textures/modular_urban_apartments_facade/textures/modular_urban_apartments_facade_objects_diff_2k.jpg",
+  "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/modular_urban_apartments_facade/modular_urban_apartments_facade_objects_diff_2k.jpg",
+  "size": 2013153,
+  "sha256": "0fe0a7ef75c49a7f4f16699b6bfe99f8455f384aefe256d5d0f568fd730c4a26",
+  "source": "modular_urban_apartments_facade"
+ },
+ {
+  "path": "textures/modular_urban_apartments_facade/textures/modular_urban_apartments_facade_objects_nor_gl_2k.jpg",
+  "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/modular_urban_apartments_facade/modular_urban_apartments_facade_objects_nor_gl_2k.jpg",
+  "size": 2064585,
+  "sha256": "8c3cfb763c1343eed3082ba5f256f9d9c80775f6199aca9dc6434843e7b7a9dd",
+  "source": "modular_urban_apartments_facade"
+ },
+ {
+  "path": "textures/modular_urban_apartments_facade/textures/modular_urban_apartments_facade_plaster_arm_2k.jpg",
+  "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/modular_urban_apartments_facade/modular_urban_apartments_facade_plaster_arm_2k.jpg",
+  "size": 2352206,
+  "sha256": "0658b150074321691cdd81e04d0c42966034f45f4c74b501ec497a29c4144375",
+  "source": "modular_urban_apartments_facade"
+ },
+ {
+  "path": "textures/modular_urban_apartments_facade/textures/modular_urban_apartments_facade_plaster_diff_2k.jpg",
+  "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/modular_urban_apartments_facade/modular_urban_apartments_facade_plaster_diff_2k.jpg",
+  "size": 2238064,
+  "sha256": "56189b59a07675924e8c82d2aa963f861c60191fef337e29cca8f09b47767f72",
+  "source": "modular_urban_apartments_facade"
+ },
+ {
+  "path": "textures/modular_urban_apartments_facade/textures/modular_urban_apartments_facade_plaster_nor_gl_2k.jpg",
+  "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/modular_urban_apartments_facade/modular_urban_apartments_facade_plaster_nor_gl_2k.jpg",
+  "size": 4895944,
+  "sha256": "582ac0de84d07e45d467ac898d2c14492db2258d06fbeba65644c25a346564ec",
+  "source": "modular_urban_apartments_facade"
+ },
+ {
+  "path": "textures/modular_urban_apartments_facade/textures/modular_urban_apartments_facade_trim_01_arm_2k.jpg",
+  "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/modular_urban_apartments_facade/modular_urban_apartments_facade_trim_01_arm_2k.jpg",
+  "size": 2559719,
+  "sha256": "c34c3eb081a60a8d5daacc217bdca889c945225be79b272135abd08fb6b8aa85",
+  "source": "modular_urban_apartments_facade"
+ },
+ {
+  "path": "textures/modular_urban_apartments_facade/textures/modular_urban_apartments_facade_trim_01_diff_2k.jpg",
+  "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/modular_urban_apartments_facade/modular_urban_apartments_facade_trim_01_diff_2k.jpg",
+  "size": 2198191,
+  "sha256": "6446a76c4b45a88101f2ba14723ca53f5f2269721249461fcff4c666914b626a",
+  "source": "modular_urban_apartments_facade"
+ },
+ {
+  "path": "textures/modular_urban_apartments_facade/textures/modular_urban_apartments_facade_trim_01_nor_gl_2k.jpg",
+  "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/modular_urban_apartments_facade/modular_urban_apartments_facade_trim_01_nor_gl_2k.jpg",
+  "size": 3610799,
+  "sha256": "cecff1160db9801e7c7d7eb2be4cae63cc883f8e1af9e496a0025a0776610813",
+  "source": "modular_urban_apartments_facade"
+ },
+ {
+  "path": "textures/modular_urban_apartments_facade/textures/modular_urban_apartments_facade_trim_02_arm_2k.jpg",
+  "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/modular_urban_apartments_facade/modular_urban_apartments_facade_trim_02_arm_2k.jpg",
+  "size": 2887047,
+  "sha256": "bab306cc2a40a9f699e5c33fd97e0f3a4ac1817e71afa47518861fb452011e86",
+  "source": "modular_urban_apartments_facade"
+ },
+ {
+  "path": "textures/modular_urban_apartments_facade/textures/modular_urban_apartments_facade_trim_02_diff_2k.jpg",
+  "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/modular_urban_apartments_facade/modular_urban_apartments_facade_trim_02_diff_2k.jpg",
+  "size": 1991640,
+  "sha256": "9fa34f2f5c1c421f700b16bd21e143d34c0b5e65423b8d7b5203d2b8761594e4",
+  "source": "modular_urban_apartments_facade"
+ },
+ {
+  "path": "textures/modular_urban_apartments_facade/textures/modular_urban_apartments_facade_trim_02_nor_gl_2k.jpg",
+  "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/modular_urban_apartments_facade/modular_urban_apartments_facade_trim_02_nor_gl_2k.jpg",
+  "size": 3427345,
+  "sha256": "eef1cf6efafd3cb92a23d382d09db5817f51dd3f1c09b5785e192bf4561e70c5",
+  "source": "modular_urban_apartments_facade"
+ },
+ {
+  "path": "textures/qwantani_dusk_2_puresky.hdr",
+  "url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/2k/qwantani_dusk_2_puresky_2k.hdr",
+  "size": 4612798,
+  "sha256": "440d1b5d29c79bea0985a13777642df6829e80399602a9d5f39bc20203ae6d1b",
+  "source": "qwantani_dusk_2_puresky"
+ },
+ {
+  "path": "textures/red_brick_03/AO.jpg",
+  "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/4k/red_brick_03/red_brick_03_ao_4k.jpg",
+  "size": 8044918,
+  "sha256": "a80d575ecf4bf2c70f3c0c1d7bb6c99407250b5bc66ad7660ad89bf3ff3fb443",
+  "source": "red_brick_03"
+ },
+ {
+  "path": "textures/red_brick_03/Diffuse.jpg",
+  "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/4k/red_brick_03/red_brick_03_diff_4k.jpg",
+  "size": 11437615,
+  "sha256": "7c6b3e81a20efc8c53fe85b83aa9727d38a2b0fe29fbca4bcf100db711fe8cda",
+  "source": "red_brick_03"
+ },
+ {
+  "path": "textures/red_brick_03/Displacement.jpg",
+  "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/4k/red_brick_03/red_brick_03_disp_4k.jpg",
+  "size": 1741329,
+  "sha256": "4f438ba8fc7244d36c95e06b49b5a4114d689bbcb336188ab06b4df13061969c",
+  "source": "red_brick_03"
+ },
+ {
+  "path": "textures/red_brick_03/Rough.jpg",
+  "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/4k/red_brick_03/red_brick_03_rough_4k.jpg",
+  "size": 4908970,
+  "sha256": "6f22f26a1ddd593752f524c0c189a8c0f13233e77fd52907b62c2a5bbe4bf7fd",
+  "source": "red_brick_03"
+ },
+ {
+  "path": "textures/red_brick_03/nor_gl.jpg",
+  "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/4k/red_brick_03/red_brick_03_nor_gl_4k.jpg",
+  "size": 11123969,
+  "sha256": "5858d90d1b7e333890a61b51040615021660760273a0025b5348c84f436f6dd8",
+  "source": "red_brick_03"
+ },
+ {
+  "path": "textures/rusty_painted_metal/AO.jpg",
+  "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/4k/rusty_painted_metal/rusty_painted_metal_ao_4k.jpg",
+  "size": 6457518,
+  "sha256": "a40f80c651502cd671f56212fdd16a4536636c183197a293a9f034b80f03bb09",
+  "source": "rusty_painted_metal"
+ },
+ {
+  "path": "textures/rusty_painted_metal/Diffuse.jpg",
+  "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/4k/rusty_painted_metal/rusty_painted_metal_diff_4k.jpg",
+  "size": 8055504,
+  "sha256": "714a7afb10317bf3817f5f6a7f43bde8db0ec6819aced5d23754d2cc0aaa3143",
+  "source": "rusty_painted_metal"
+ },
+ {
+  "path": "textures/rusty_painted_metal/Displacement.jpg",
+  "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/4k/rusty_painted_metal/rusty_painted_metal_disp_4k.jpg",
+  "size": 2032625,
+  "sha256": "63ae796f30d90273e83e90cb5246cc91a59d1a5a6e05f950c6f8fca738977601",
+  "source": "rusty_painted_metal"
+ },
+ {
+  "path": "textures/rusty_painted_metal/Rough.jpg",
+  "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/4k/rusty_painted_metal/rusty_painted_metal_rough_4k.jpg",
+  "size": 5708317,
+  "sha256": "4acb646a525b870ec69b2b725a467f278de86cd411d1b36e37967cde940ae47e",
+  "source": "rusty_painted_metal"
+ },
+ {
+  "path": "textures/rusty_painted_metal/nor_gl.jpg",
+  "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/4k/rusty_painted_metal/rusty_painted_metal_nor_gl_4k.jpg",
+  "size": 10395627,
+  "sha256": "efdad4e513f7f48192c1fd095b8ef9f522e5e9e0494fc65e90a93b1db01791df",
+  "source": "rusty_painted_metal"
+ },
+ {
+  "path": "textures/street_lamp_01/street_lamp_01.bin",
+  "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/street_lamp_01/street_lamp_01.bin",
+  "size": 748908,
+  "sha256": "c283db9b6d95835d9e8fc1692829acadcb21a0623b2daaa7231cec1440488401",
+  "source": "street_lamp_01"
+ },
+ {
+  "path": "textures/street_lamp_01/street_lamp_01.gltf",
+  "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/2k/street_lamp_01/street_lamp_01_2k.gltf",
+  "size": 6419,
+  "sha256": "d4f1c69cc433a5ee4b51035d6df3a0f1aaa2584ca6305bd2c02c93505e707f3e",
+  "source": "street_lamp_01"
+ },
+ {
+  "path": "textures/street_lamp_01/textures/street_lamp_01_arm_2k.jpg",
+  "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/street_lamp_01/street_lamp_01_arm_2k.jpg",
+  "size": 2332682,
+  "sha256": "dadbbf2c75473587e6023d3555f81ea4fcb899976405c61aada539c6078e24e2",
+  "source": "street_lamp_01"
+ },
+ {
+  "path": "textures/street_lamp_01/textures/street_lamp_01_diff_2k.jpg",
+  "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/street_lamp_01/street_lamp_01_diff_2k.jpg",
+  "size": 993834,
+  "sha256": "c50a25bb68902c9e5909160924f615b4c58f31600e175c6aa976cc7b623ce41c",
+  "source": "street_lamp_01"
+ },
+ {
+  "path": "textures/street_lamp_01/textures/street_lamp_01_nor_gl_2k.jpg",
+  "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/street_lamp_01/street_lamp_01_nor_gl_2k.jpg",
+  "size": 1827395,
+  "sha256": "b63b40563939f3f1b2bb2bd45525f184c9d71d124020414d2f6dd0e8671e7611",
+  "source": "street_lamp_01"
+ },
+ {
+  "path": "textures/trashbag/textures/trashbag_arm_2k.jpg",
+  "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/trashbag/trashbag_arm_2k.jpg",
+  "size": 2362466,
+  "sha256": "2a8274fd1f48ec230a5a7125c9840073b983c70bdc6cc90b456d9c68f27023bf",
+  "source": "trashbag"
+ },
+ {
+  "path": "textures/trashbag/textures/trashbag_diff_2k.jpg",
+  "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/trashbag/trashbag_diff_2k.jpg",
+  "size": 1142564,
+  "sha256": "aec8e973460c58a9de52e42ea6e2f80565cc16cb38a487e4f2e2e0fd32a710a8",
+  "source": "trashbag"
+ },
+ {
+  "path": "textures/trashbag/textures/trashbag_nor_gl_2k.jpg",
+  "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/trashbag/trashbag_nor_gl_2k.jpg",
+  "size": 1659399,
+  "sha256": "7d7893ef3143770e9da25c80debccf6ea6ad913be78beef5df9c861bb94afa85",
+  "source": "trashbag"
+ },
+ {
+  "path": "textures/trashbag/trashbag.bin",
+  "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/trashbag/trashbag.bin",
+  "size": 106316,
+  "sha256": "7bfac5b9c39a058af347944b437f712718ec129ec883c16339179862cc155fe2",
+  "source": "trashbag"
+ },
+ {
+  "path": "textures/trashbag/trashbag.gltf",
+  "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/2k/trashbag/trashbag_2k.gltf",
+  "size": 2738,
+  "sha256": "aa8e3e600b17f0dc39cb7c99ca37f9189ecd4e1012500c33688eeab01ce33de0",
+  "source": "trashbag"
+ },
+ {
+  "path": "textures/utility_box_02/textures/utility_box_02_arm_2k.jpg",
+  "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/utility_box_02/utility_box_02_arm_2k.jpg",
+  "size": 2598114,
+  "sha256": "e767bef42b431106db00cfb50374dd399f8acfe8a8d05045ab2590593920a177",
+  "source": "utility_box_02"
+ },
+ {
+  "path": "textures/utility_box_02/textures/utility_box_02_diff_2k.jpg",
+  "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/utility_box_02/utility_box_02_diff_2k.jpg",
+  "size": 1960930,
+  "sha256": "59554c019e3bf270cd59eae1ff4f105ba92383174d9b706120cc92de872751a6",
+  "source": "utility_box_02"
+ },
+ {
+  "path": "textures/utility_box_02/textures/utility_box_02_nor_gl_2k.jpg",
+  "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/utility_box_02/utility_box_02_nor_gl_2k.jpg",
+  "size": 2335447,
+  "sha256": "e8963358ce46a96cd63e78a5a950f06043231dfd2a7e31e4a9ed9d176ceac638",
+  "source": "utility_box_02"
+ },
+ {
+  "path": "textures/utility_box_02/utility_box_02.bin",
+  "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/utility_box_02/utility_box_02.bin",
+  "size": 199784,
+  "sha256": "0f0a3f8ecc0358e36e97120aa752c2456a78bf922671e6f77e402b0aa58ecfce",
+  "source": "utility_box_02"
+ },
+ {
+  "path": "textures/utility_box_02/utility_box_02.gltf",
+  "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/2k/utility_box_02/utility_box_02_2k.gltf",
+  "size": 2764,
+  "sha256": "31abfd95a081532fcba40239cb9aa499c62394ae9b18e756ab49e8c4e1c5e4a7",
+  "source": "utility_box_02"
+ },
+ {
+  "path": "textures/water_manhole_cover/textures/water_manhole_cover_arm_2k.jpg",
+  "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/water_manhole_cover/water_manhole_cover_arm_2k.jpg",
+  "size": 2167214,
+  "sha256": "e58a4c473f0233d6c41c71d5a0b7b5d616160432d5fe299f071a1351b3640a15",
+  "source": "water_manhole_cover"
+ },
+ {
+  "path": "textures/water_manhole_cover/textures/water_manhole_cover_diff_2k.jpg",
+  "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/water_manhole_cover/water_manhole_cover_diff_2k.jpg",
+  "size": 1519932,
+  "sha256": "f3038b11493dd09626e7b1e34c8eb72a8f594d77d9084d06d67bef34a35a8371",
+  "source": "water_manhole_cover"
+ },
+ {
+  "path": "textures/water_manhole_cover/textures/water_manhole_cover_nor_gl_2k.jpg",
+  "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/water_manhole_cover/water_manhole_cover_nor_gl_2k.jpg",
+  "size": 4062229,
+  "sha256": "abdfc1f149e31989b9a29dd7d812e4751ec7fe7593a71213db8774c12b65814b",
+  "source": "water_manhole_cover"
+ },
+ {
+  "path": "textures/water_manhole_cover/water_manhole_cover.bin",
+  "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/4k/water_manhole_cover/water_manhole_cover.bin",
+  "size": 202320,
+  "sha256": "ada713d1f6f879164d3475e2ee18d69b4c4ecc8f100126e3921b7b3ea42c9267",
+  "source": "water_manhole_cover"
+ },
+ {
+  "path": "textures/water_manhole_cover/water_manhole_cover.gltf",
+  "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/2k/water_manhole_cover/water_manhole_cover_2k.gltf",
+  "size": 4253,
+  "sha256": "43fefd4fedda1ce67f5571f4e02fb78852583daa43c5de92fd9cb56c870a2ad1",
+  "source": "water_manhole_cover"
+ },
+ {
+  "path": "textures/worn_asphalt/AO.jpg",
+  "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/4k/worn_asphalt/worn_asphalt_ao_4k.jpg",
+  "size": 14730444,
+  "sha256": "52b887a9627a5c2700b2ea7f6d3277d88176f51144362bbc1e5767000c3ff12d",
+  "source": "worn_asphalt"
+ },
+ {
+  "path": "textures/worn_asphalt/Diffuse.jpg",
+  "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/4k/worn_asphalt/worn_asphalt_diff_4k.jpg",
+  "size": 13512727,
+  "sha256": "046f5b44b4001831fb9c3fcd9be067dc955cfcf8df9acd10641b5db5bd416d38",
+  "source": "worn_asphalt"
+ },
+ {
+  "path": "textures/worn_asphalt/Displacement.jpg",
+  "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/4k/worn_asphalt/worn_asphalt_disp_4k.jpg",
+  "size": 6977379,
+  "sha256": "f01ec139bdba853aff99363494331f618f526f0bfe46fbab178f2e66df9b21ac",
+  "source": "worn_asphalt"
+ },
+ {
+  "path": "textures/worn_asphalt/Rough.jpg",
+  "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/4k/worn_asphalt/worn_asphalt_rough_4k.jpg",
+  "size": 6785313,
+  "sha256": "6faf78d2b772ac550c5e36065b6a54b222118a7b90ac2059854b50fa65aa683a",
+  "source": "worn_asphalt"
+ },
+ {
+  "path": "textures/worn_asphalt/nor_gl.jpg",
+  "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/4k/worn_asphalt/worn_asphalt_nor_gl_4k.jpg",
+  "size": 20750245,
+  "sha256": "72f2424c3b13e336e5a21a65023ba812a1d46685fc8f4bb75d46a0d4a47d38b3",
+  "source": "worn_asphalt"
+ },
+ {
+  "path": "textures/worn_shutter/AO.jpg",
+  "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/4k/worn_shutter/worn_shutter_ao_4k.jpg",
+  "size": 7950952,
+  "sha256": "ddbb2a7bdc58d84fdc2bf28cd37747e0e3ccc3a8e280bd14ac92a8b7bcbb0b35",
+  "source": "worn_shutter"
+ },
+ {
+  "path": "textures/worn_shutter/Diffuse.jpg",
+  "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/4k/worn_shutter/worn_shutter_diff_4k.jpg",
+  "size": 7611073,
+  "sha256": "5a179def840912a296612d0ce3606a64362f0a9fbd82f0bb08b1e1667822b47b",
+  "source": "worn_shutter"
+ },
+ {
+  "path": "textures/worn_shutter/Displacement.jpg",
+  "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/4k/worn_shutter/worn_shutter_disp_4k.jpg",
+  "size": 2496777,
+  "sha256": "2c68fff11efa82e068a9c7498ba774aa9f406c512ce83c26fa010fd12bea0ee7",
+  "source": "worn_shutter"
+ },
+ {
+  "path": "textures/worn_shutter/Rough.jpg",
+  "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/4k/worn_shutter/worn_shutter_rough_4k.jpg",
+  "size": 3678638,
+  "sha256": "ab32f477cf9155f5103a1b880721a68867aa2d043c8ebc20dfb0b49de97caffa",
+  "source": "worn_shutter"
+ },
+ {
+  "path": "textures/worn_shutter/nor_gl.jpg",
+  "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/4k/worn_shutter/worn_shutter_nor_gl_4k.jpg",
+  "size": 11518863,
+  "sha256": "9c915d045451d432976fe45c8071b1e328a78eabf6a0e8ed91dae334e359699e",
+  "source": "worn_shutter"
+ }
+]

@@ -1,0 +1,6 @@
+line-length = 120
+target-version = "py311"
+
+[lint]
+select = ["E9", "F"]
+ignore = ["F841"] # the scene keeps a few names for parts it builds and never touches again

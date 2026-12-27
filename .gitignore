@@ -1,0 +1,7 @@
+__pycache__/
+.venv/
+/assets/download/
+/frames/
+/out/
+.DS_Store
+.scratch/
