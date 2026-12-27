@@ -106,7 +106,7 @@ Three things made the most difference:
 
 **Can I use it in my own film?** Yes. Keep the credits in [CREDITS.md](CREDITS.md) for the models and photos you show.
 
-**Do I need a fast computer?** Not for one picture. For the whole film, plan a night.
+**Do I need a fast computer?** Not for one picture: 1280 wide takes about 20 seconds on an M3 Max, 4K about a minute. For the whole film, plan a night.
 
 **Can I use the code in a closed-source product?** Write to song@entropinia.com for a commercial licence.
 
