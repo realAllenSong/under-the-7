@@ -1,6 +1,9 @@
 line-length = 120
 target-version = "py311"
 
+# the CLA check is the same file in all my repos and keeps its own formatting
+extend-exclude = [".github"]
+
 [lint]
 select = ["E9", "F"]
 ignore = ["F841"] # the scene keeps a few names for parts it builds and never touches again
